@@ -1,5 +1,19 @@
 {
-  "languages": [],
-  "frameworks": [],
-  "status": "Awaiting first scan"
+  "languages": [
+    "CSS",
+    "JavaScript",
+    "HTML",
+    "TypeScript",
+    "Shell",
+    "Python",
+    "Liquid",
+    "PowerShell"
+  ],
+  "frameworks": [
+    "Vite",
+    "Tailwind CSS",
+    "React",
+    "Firebase"
+  ],
+  "status": "Synced from public repositories"
 }

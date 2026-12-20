@@ -10,9 +10,17 @@
 <path d="M438 74H796C799.183 74 802.235 75.2643 804.485 77.5147L820.485 93.5147C822.736 95.7652 824 98.8174 824 102V226C824 232.627 818.627 238 812 238H438C431.373 238 426 232.627 426 226V86C426 79.3726 431.373 74 438 74Z" fill="#161B22" stroke="#30363D" stroke-width="1"/>
 <rect x="446" y="94" width="14" height="14" rx="7" fill="#D5E3C2"/>
 <text x="470" y="105" font-size="11.5" font-weight="700" fill="#D5E3C2" letter-spacing="0.9">FRAMEWORKS &amp; LIBRARIES</text>
-<text x="36" y="142" font-size="14" font-weight="600" fill="#E6EDF3">Awaiting first scan</text>
-<text x="36" y="164" font-size="12.5" font-weight="400" fill="#8B949E">Run the GitHub Action to populate languages</text>
-<text x="446" y="142" font-size="14" font-weight="600" fill="#E6EDF3">Awaiting first scan</text>
-<text x="446" y="164" font-size="12.5" font-weight="400" fill="#8B949E">Run the GitHub Action to populate frameworks</text>
-<text x="16" y="264" font-size="12" font-weight="400" fill="#8B949E">Status: Awaiting first scan</text>
+<rect x="36" y="124" width="51" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="48" cy="138" r="3.2" fill="#FBC63C"/><text x="57" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">CSS</text>
+<rect x="95" y="124" width="100" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="107" cy="138" r="3.2" fill="#FBC63C"/><text x="116" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">JavaScript</text>
+<rect x="203" y="124" width="58" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="215" cy="138" r="3.2" fill="#FBC63C"/><text x="224" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">HTML</text>
+<rect x="269" y="124" width="100" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="281" cy="138" r="3.2" fill="#FBC63C"/><text x="290" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">TypeScript</text>
+<rect x="36" y="162" width="65" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="48" cy="176" r="3.2" fill="#FBC63C"/><text x="57" y="180.5" font-size="12.5" font-weight="500" fill="#E6EDF3">Shell</text>
+<rect x="109" y="162" width="72" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="121" cy="176" r="3.2" fill="#FBC63C"/><text x="130" y="180.5" font-size="12.5" font-weight="500" fill="#E6EDF3">Python</text>
+<rect x="189" y="162" width="72" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="201" cy="176" r="3.2" fill="#FBC63C"/><text x="210" y="180.5" font-size="12.5" font-weight="500" fill="#E6EDF3">Liquid</text>
+<rect x="269" y="162" width="100" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="281" cy="176" r="3.2" fill="#FBC63C"/><text x="290" y="180.5" font-size="12.5" font-weight="500" fill="#E6EDF3">PowerShell</text>
+<rect x="446" y="124" width="58" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="458" cy="138" r="3.2" fill="#D5E3C2"/><text x="467" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">Vite</text>
+<rect x="512" y="124" width="114" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="524" cy="138" r="3.2" fill="#D5E3C2"/><text x="533" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">Tailwind CSS</text>
+<rect x="634" y="124" width="65" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="646" cy="138" r="3.2" fill="#D5E3C2"/><text x="655" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">React</text>
+<rect x="707" y="124" width="86" height="28" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1"/><circle cx="719" cy="138" r="3.2" fill="#D5E3C2"/><text x="728" y="142.5" font-size="12.5" font-weight="500" fill="#E6EDF3">Firebase</text>
+<text x="16" y="264" font-size="12" font-weight="400" fill="#8B949E">Status: Synced from public repositories</text>
 </g></svg>
