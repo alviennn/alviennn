@@ -1,0 +1,5 @@
+1. Extract ZIP. Upload README.md, assets, data, scripts and .github to the root of alviennn/alviennn. Do not upload INSTALL.txt.
+2. For reliable upload of hidden .github directory use Git locally, or create .github/workflows/update-technologies.yml via GitHub Add file > Create new file and paste its contents.
+3. In repository Settings > Actions > General, allow workflows and read/write permissions if permitted. Open Actions > Update profile technologies > Run workflow on the default branch.
+4. The initial technologies image is intentionally empty until the first successful scan. Public repositories only; forks, archived and profile repository excluded. Scheduled runs may be delayed. If API rate limit, truncated tree, malformed manifest or push permissions cause failure, check Actions logs. Existing assets remain unchanged when scanning fails.
+5. The scanner uses a curated framework list, not exhaustive detection. It does not publish private repository information. No external service or personal token required for public scan.
