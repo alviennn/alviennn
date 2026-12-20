@@ -13,9 +13,7 @@
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
     <text x="16" y="68" font-size="54" font-weight="800" fill="#F0F6FC" letter-spacing="-1.4">Alvien Ridho</text>
 
-    <text x="18" y="104" font-size="21" font-weight="400" fill="#9BA3AF">
-      System Analyst, UI/UX Designer and <tspan fill="#E6EDF3" font-weight="400">Frontend Developer</tspan>
-    </text>
+    <text x="18" y="104" font-size="21" font-weight="400" fill="#9BA3AF">System Analyst, UI/UX Designer and Frontend Developer</text>
 
     <text x="18" y="140" font-size="15.5" font-weight="400" fill="#D0D7DE">I'm a System Analyst, UI/UX Designer, and Frontend Developer. I analyze business requirements and design</text>
     <text x="18" y="164" font-size="15.5" font-weight="400" fill="#D0D7DE">intuitive digital experiences. I build responsive applications and ensure software quality through testing.</text>
