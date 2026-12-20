@@ -3,7 +3,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/alviennn/portfolio-alvien"><img src="assets/icon-portfolio.svg" width="15" height="15" alt="" align="absmiddle" /> Portfolio</a>
+  <a href="https://portofolioalvien.vercel.app/"><img src="assets/icon-portfolio.svg" width="15" height="15" alt="" align="absmiddle" /> Portfolio</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/alvienrnp/"><img src="assets/icon-linkedin.svg" width="15" height="15" alt="" align="absmiddle" /> LinkedIn</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
@@ -23,10 +23,6 @@
 </p>
 
 <p>
-  <a href="data/technologies.json">View full detected technology list (JSON)</a>
-</p>
-
-<p>
   <img src="assets/toolbox.svg" width="840" alt="Design and Tools: Figma, FigJam, Git, GitHub, Postman" />
 </p>
 
@@ -39,7 +35,7 @@
 <sub>
   Open to collaborating on product analysis, interface systems, and frontend engineering.
   &nbsp;·&nbsp;
-  <a href="https://github.com/alviennn/portfolio-alvien">Portfolio</a>
+  <a href="https://portofolioalvien.vercel.app/">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/alvienrnp/">LinkedIn</a>
   &nbsp;·&nbsp;
