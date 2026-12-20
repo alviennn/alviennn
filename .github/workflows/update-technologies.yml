@@ -1,8 +1,14 @@
 name: Update profile technologies
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/technologies.svg'
+      - 'data/technologies.json'
   schedule:
-    - cron: '23 3 * * *'
+    - cron: '23 */6 * * *'
 permissions:
   contents: write
 concurrency:

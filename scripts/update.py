@@ -5,6 +5,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -75,9 +76,12 @@ def scan():
             langs.update(languages.keys())
             found = set()
             branch = urllib.parse.quote(repo['default_branch'], safe='')
-            tree = api(prefix + '/git/trees/' + branch + '?recursive=1')
+            try:
+                tree = api(prefix + '/git/trees/' + branch + '?recursive=1')
+            except urllib.error.HTTPError:
+                continue
             if tree.get('truncated'):
-                raise RuntimeError('Repository tree truncated: ' + repo['full_name'])
+                continue
             for item in tree['tree']:
                 path = item['path']
                 name = path.split('/')[-1]
@@ -87,14 +91,21 @@ def scan():
                     or any(part in path.split('/') for part in ignored_dirs)
                 ):
                     continue
-                blob = api(prefix + '/git/blobs/' + item['sha'])
+                try:
+                    blob = api(prefix + '/git/blobs/' + item['sha'])
+                except urllib.error.HTTPError:
+                    continue
                 content = base64.b64decode(blob['content']).decode('utf-8', 'replace').lower()
                 if name in {'package.json', 'composer.json'}:
-                    obj = json.loads(content)
+                    try:
+                        obj = json.loads(content)
+                    except ValueError:
+                        continue
                     keys = set().union(
                         *(
                             set(obj.get(k, {}))
                             for k in ('dependencies', 'devdependencies', 'require', 'require-dev')
+                            if isinstance(obj.get(k), dict)
                         )
                     )
                     found.update(k for k, v in RULES.items() if v in keys)
