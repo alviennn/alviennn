@@ -1,18 +1,47 @@
-![Alvien Ridho, System Analyst, UI/UX Designer and Frontend Developer](assets/hero.svg)
+<p>
+  <img src="assets/hero.svg" width="840" alt="Alvien Ridho - System Analyst, UI/UX Designer and Frontend Developer" />
+</p>
 
-I translate business requirements into intuitive interfaces, functional applications and maintainable digital products.
+<p>
+  <a href="https://github.com/alviennn/portfolio-alvien"><img src="assets/icon-portfolio.svg" width="15" height="15" alt="" align="absmiddle" /> Portfolio</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/alvienrnp/"><img src="assets/icon-linkedin.svg" width="15" height="15" alt="" align="absmiddle" /> LinkedIn</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="mailto:alvien.rnp@gmail.com"><img src="assets/icon-email.svg" width="15" height="15" alt="" align="absmiddle" /> Email</a>
+</p>
 
-[Portfolio](https://github.com/alviennn/portfolio-alvien) / [LinkedIn](https://www.linkedin.com/in/alvienrnp/) / [Email](mailto:alvien.rnp@gmail.com)
+<p>
+  <img src="assets/expertise.svg" width="840" alt="What I do: System Analysis, UI/UX Design, Frontend Development and Quality Assurance" />
+</p>
 
-![What I do: System Analysis, UI/UX Design, Frontend Development and Quality Assurance](assets/expertise.svg)
+<p>
+  <img src="assets/workflow.svg" width="840" alt="How I work: Discover, Design, Develop, Test" />
+</p>
 
-![How I work: Discover, Design, Develop, Test](assets/workflow.svg)
+<p>
+  <img src="assets/technologies.svg" width="840" alt="Technologies automatically updated from GitHub repositories" />
+</p>
 
-![Technologies detected from public repositories](assets/technologies.svg)
+<p>
+  <a href="data/technologies.json">View full detected technology list (JSON)</a>
+</p>
 
-[Full detected technology list](data/technologies.json)
+<p>
+  <img src="assets/toolbox.svg" width="840" alt="Design and Tools: Figma, FigJam, Git, GitHub, Postman" />
+</p>
 
-**Design & Tools**  
-Figma, FigJam, Git, GitHub, Postman
+<p>
+  <img src="assets/principles.svg" width="840" alt="Core Principles: Clarity First, Systems Over Pages, Verified Quality" />
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/alvienrnp/) / [Email](mailto:alvien.rnp@gmail.com)
+---
+
+<sub>
+  Open to collaborating on product analysis, interface systems, and frontend engineering.
+  &nbsp;·&nbsp;
+  <a href="https://github.com/alviennn/portfolio-alvien">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/alvienrnp/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:alvien.rnp@gmail.com">Email</a>
+</sub>

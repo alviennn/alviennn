@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" fill="none" role="img">
+  <title>How I work: Discover, Design, Develop, Test</title>
+  <rect width="840" height="148" rx="16" fill="#0D1117"/>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Section Title -->
+    <text x="16" y="32" font-size="22" font-weight="700" fill="#F0F6FC" letter-spacing="-0.3">How I work</text>
+
+    <!-- Step 1: Discover -->
+    <rect x="16" y="50" width="170" height="46" rx="23" fill="#FBC63C"/>
+    <text x="101" y="79" text-anchor="middle" font-size="17" font-weight="700" fill="#111315">Discover</text>
+    <text x="101" y="116" text-anchor="middle" font-size="12" font-weight="400" fill="#8B949E">Scope &amp; requirements</text>
+
+    <!-- Arrow 1 -->
+    <g stroke="#8B949E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="199" y1="73" x2="219" y2="73"/>
+      <path d="M214 68L220 73L214 78"/>
+    </g>
+
+    <!-- Step 2: Design -->
+    <rect x="232" y="50" width="170" height="46" rx="23" fill="#F27052"/>
+    <text x="317" y="79" text-anchor="middle" font-size="17" font-weight="700" fill="#111315">Design</text>
+    <text x="317" y="116" text-anchor="middle" font-size="12" font-weight="400" fill="#8B949E">Flows &amp; design systems</text>
+
+    <!-- Arrow 2 -->
+    <g stroke="#8B949E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="415" y1="73" x2="435" y2="73"/>
+      <path d="M430 68L436 73L430 78"/>
+    </g>
+
+    <!-- Step 3: Develop -->
+    <rect x="448" y="50" width="170" height="46" rx="23" fill="#D5E3C2"/>
+    <text x="533" y="79" text-anchor="middle" font-size="17" font-weight="700" fill="#111315">Develop</text>
+    <text x="533" y="116" text-anchor="middle" font-size="12" font-weight="400" fill="#8B949E">Clean responsive UI</text>
+
+    <!-- Arrow 3 -->
+    <g stroke="#8B949E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="631" y1="73" x2="651" y2="73"/>
+      <path d="M646 68L652 73L646 78"/>
+    </g>
+
+    <!-- Step 4: Test -->
+    <rect x="664" y="50" width="160" height="46" rx="23" fill="#F4A6C2"/>
+    <text x="744" y="79" text-anchor="middle" font-size="17" font-weight="700" fill="#111315">Test</text>
+    <text x="744" y="116" text-anchor="middle" font-size="12" font-weight="400" fill="#8B949E">Verify &amp; refine</text>
+
+    <!-- Subtle divider -->
+    <line x1="16" y1="138" x2="824" y2="138" stroke="#21262D" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" fill="none" role="img">
+  <title>What I do: System Analysis, UI/UX Design, Frontend Development and Quality Assurance</title>
+  <rect width="840" height="460" rx="16" fill="#0D1117"/>
+
+  <line x1="16" y1="10" x2="824" y2="10" stroke="#21262D" stroke-width="1"/>
+
+  <g transform="translate(0, 16)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <!-- Section Title -->
+    <text x="16" y="34" font-size="22" font-weight="700" fill="#F0F6FC" letter-spacing="-0.3">What I do</text>
+
+    <!-- Card 1: System Analysis (Yellow, large top-right curve) -->
+    <path d="M28 54H342C384 54 414 84 414 126V224C414 230.627 408.627 236 402 236H28C21.3726 236 16 230.627 16 224V66C16 59.3726 21.3726 54 28 54Z" fill="#FBC63C"/>
+    <text x="44" y="84" font-size="11.5" font-weight="600" fill="#18191B" letter-spacing="0.9">DISCOVERY &amp; REQUIREMENTS</text>
+    <text x="44" y="132" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">System</text>
+    <text x="44" y="170" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">Analysis</text>
+    <text x="44" y="210" font-size="14" font-weight="500" fill="#1F2328">Requirements and business processes</text>
+    <g opacity="0.22" stroke="#111315" stroke-width="1.75" fill="none">
+      <rect x="348" y="176" width="16" height="12" rx="2.5"/>
+      <rect x="378" y="196" width="16" height="12" rx="2.5"/>
+      <path d="M364 182H371V202H378" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Card 2: UI/UX Design (Coral, soft bottom-right curve) -->
+    <path d="M438 54H812C818.627 54 824 59.3726 824 66V210C824 224.359 812.359 236 798 236H438C431.373 236 426 230.627 426 224V66C426 59.3726 431.373 54 438 54Z" fill="#F27052"/>
+    <text x="454" y="84" font-size="11.5" font-weight="600" fill="#18191B" letter-spacing="0.9">PRODUCT EXPERIENCE</text>
+    <text x="454" y="132" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">UI/UX</text>
+    <text x="454" y="170" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">Design</text>
+    <text x="454" y="210" font-size="14" font-weight="500" fill="#1F2328">Interfaces and design systems</text>
+    <g opacity="0.22" stroke="#111315" stroke-width="1.75" fill="none">
+      <rect x="760" y="76" width="38" height="28" rx="4"/>
+      <line x1="760" y1="85" x2="798" y2="85"/>
+      <rect x="766" y="91" width="12" height="7" rx="1.5"/>
+      <line x1="783" y1="93" x2="792" y2="93" stroke-linecap="round"/>
+      <line x1="783" y1="97" x2="790" y2="97" stroke-linecap="round"/>
+    </g>
+
+    <!-- Card 3: Frontend Development (Sage, clean rounded) -->
+    <rect x="16" y="248" width="398" height="182" rx="12" fill="#D5E3C2"/>
+    <text x="44" y="278" font-size="11.5" font-weight="600" fill="#18191B" letter-spacing="0.9">IMPLEMENTATION</text>
+    <text x="44" y="326" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">Frontend</text>
+    <text x="44" y="364" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">Development</text>
+    <text x="44" y="404" font-size="14" font-weight="500" fill="#1F2328">Responsive and maintainable applications</text>
+    <g opacity="0.22" stroke="#111315" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M362 276L354 284L362 292"/>
+      <path d="M384 276L392 284L384 292"/>
+      <path d="M376 273L370 295"/>
+    </g>
+
+    <!-- Card 4: Quality Assurance (Pink, 45-degree top-right chamfer) -->
+    <path d="M438 248H756C759.183 248 762.235 249.264 764.485 251.515L820.485 307.515C822.736 309.765 824 312.817 824 316V418C824 424.627 818.627 430 812 430H438C431.373 430 426 424.627 426 418V260C426 253.373 431.373 248 438 248Z" fill="#F4A6C2"/>
+    <text x="454" y="278" font-size="11.5" font-weight="600" fill="#18191B" letter-spacing="0.9">VALIDATION</text>
+    <text x="454" y="326" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">Quality</text>
+    <text x="454" y="364" font-size="36" font-weight="800" fill="#111315" letter-spacing="-0.8">Assurance</text>
+    <text x="454" y="404" font-size="14" font-weight="500" fill="#1F2328">Testing and validation</text>
+    <g opacity="0.22" stroke="#111315" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="782" cy="392" r="13"/>
+      <path d="M776 392L780.2 396.2L788.5 388"/>
+    </g>
+  </g>
+</svg>

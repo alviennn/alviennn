@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="202" viewBox="0 0 840 202" fill="none" role="img">
+  <title>Alvien Ridho - System Analyst, UI/UX Designer and Frontend Developer</title>
+  <rect width="840" height="202" rx="16" fill="#0D1117"/>
+
+  <!-- Subtle signature 4-shape geometric motif in top-right -->
+  <g transform="translate(724, 28)">
+    <path d="M0 0H14Q20 0 20 6V20H0Z" fill="#FBC63C"/>
+    <rect x="26" y="0" width="20" height="20" rx="5" fill="#F27052"/>
+    <rect x="52" y="0" width="20" height="20" rx="10" fill="#D5E3C2"/>
+    <path d="M78 0H91L98 7V20H78Z" fill="#F4A6C2"/>
+  </g>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <text x="16" y="68" font-size="54" font-weight="800" fill="#F0F6FC" letter-spacing="-1.4">Alvien Ridho</text>
+
+    <text x="18" y="104" font-size="21" font-weight="400" fill="#9BA3AF">
+      System Analyst, UI/UX Designer and <tspan fill="#E6EDF3" font-weight="500">Frontend Developer</tspan>
+    </text>
+
+    <text x="18" y="140" font-size="15.5" font-weight="400" fill="#D0D7DE">I'm a System Analyst, UI/UX Designer, and Frontend Developer. I analyze business requirements and design</text>
+    <text x="18" y="164" font-size="15.5" font-weight="400" fill="#D0D7DE">intuitive digital experiences. I build responsive applications and ensure software quality through testing.</text>
+    <text x="18" y="188" font-size="15.5" font-weight="400" fill="#D0D7DE">I combine analysis, design, and engineering to deliver reliable digital products.</text>
+  </g>
+</svg>

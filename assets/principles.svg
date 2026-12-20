@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="186" viewBox="0 0 840 186" fill="none" role="img">
+  <title>Core Principles: Clarity First, Systems Over Pages, Verified Quality</title>
+  <rect width="840" height="186" rx="16" fill="#0D1117"/>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <text x="16" y="30" font-size="20" font-weight="700" fill="#F0F6FC" letter-spacing="-0.2">Principles</text>
+    <text x="16" y="50" font-size="13" font-weight="400" fill="#8B949E">How analysis, design, and engineering come together in practice</text>
+
+    <!-- Single unified editorial panel with 3 columns separated by hairlines -->
+    <rect x="16" y="68" width="808" height="104" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <line x1="286" y1="84" x2="286" y2="156" stroke="#21262D" stroke-width="1"/>
+    <line x1="554" y1="84" x2="554" y2="156" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Principle 01 -->
+    <path d="M36 86H46Q50 86 50 90V100H36Z" fill="#FBC63C"/>
+    <text x="58" y="97" font-size="11.5" font-weight="700" fill="#FBC63C" letter-spacing="0.6">01  CLARITY FIRST</text>
+    <text x="36" y="124" font-size="13.5" font-weight="500" fill="#E6EDF3">Align business goals and user</text>
+    <text x="36" y="144" font-size="13.5" font-weight="500" fill="#E6EDF3">flows before writing code.</text>
+
+    <!-- Principle 02 -->
+    <rect x="306" y="86" width="14" height="14" rx="3.5" fill="#F27052"/>
+    <text x="328" y="97" font-size="11.5" font-weight="700" fill="#F27052" letter-spacing="0.6">02  SYSTEMS OVER PAGES</text>
+    <text x="306" y="124" font-size="13.5" font-weight="500" fill="#E6EDF3">Build reusable components</text>
+    <text x="306" y="144" font-size="13.5" font-weight="500" fill="#E6EDF3">and consistent design tokens.</text>
+
+    <!-- Principle 03 -->
+    <path d="M574 86H583L588 91V100H574Z" fill="#F4A6C2"/>
+    <text x="596" y="97" font-size="11.5" font-weight="700" fill="#F4A6C2" letter-spacing="0.6">03  VERIFIED QUALITY</text>
+    <text x="574" y="124" font-size="13.5" font-weight="500" fill="#E6EDF3">Validate responsiveness and</text>
+    <text x="574" y="144" font-size="13.5" font-weight="500" fill="#E6EDF3">edge cases before shipping.</text>
+  </g>
+</svg>

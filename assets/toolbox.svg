@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156" fill="none" role="img">
+  <title>Design and Workflow Tools: Figma, FigJam, Git, GitHub, Postman</title>
+  <rect width="840" height="156" rx="16" fill="#0D1117"/>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <text x="16" y="30" font-size="20" font-weight="700" fill="#F0F6FC" letter-spacing="-0.2">Design &amp; Tools</text>
+    <text x="16" y="50" font-size="13" font-weight="400" fill="#8B949E">Daily instruments across discovery, interface design, and verification</text>
+
+    <!-- Structured 3-column dark bar -->
+    <rect x="16" y="68" width="260" height="72" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="34" y="84" width="12" height="12" rx="3" fill="#F27052"/>
+    <text x="54" y="94" font-size="11" font-weight="700" fill="#F27052" letter-spacing="0.8">DESIGN &amp; FLOWS</text>
+    <text x="34" y="122" font-size="15" font-weight="600" fill="#F0F6FC">Figma  ·  FigJam</text>
+
+    <rect x="290" y="68" width="260" height="72" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <rect x="308" y="84" width="12" height="12" rx="6" fill="#D5E3C2"/>
+    <text x="328" y="94" font-size="11" font-weight="700" fill="#D5E3C2" letter-spacing="0.8">VERSION CONTROL</text>
+    <text x="308" y="122" font-size="15" font-weight="600" fill="#F0F6FC">Git  ·  GitHub</text>
+
+    <rect x="564" y="68" width="260" height="72" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <path d="M582 84H590L594 88V96H582Z" fill="#F4A6C2"/>
+    <text x="602" y="94" font-size="11" font-weight="700" fill="#F4A6C2" letter-spacing="0.8">API &amp; VALIDATION</text>
+    <text x="582" y="122" font-size="15" font-weight="600" fill="#F0F6FC">Postman</text>
+  </g>
+</svg>
