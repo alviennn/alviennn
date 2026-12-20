@@ -1,55 +1,118 @@
+<div align="center">
 
-# Hi, I'm Alvien Ridho Nanda Pryastika
+<img src="./assets/profile-hero.svg" alt="Alvien Ridho Nanda Pryastika • System Analyst, UI/UX Designer and Frontend Developer" width="100%" />
 
-**System Analyst | UI/UX Designer | Frontend Developer**
+<br/>
 
-I am an Information Technology graduate from Universitas Muhammadiyah Yogyakarta with a multidisciplinary background in System Analysis, UI/UX Design, Frontend Development, and Software Quality Assurance.
+<a href="https://www.linkedin.com/in/alvienrnp/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+<a href="mailto:alvien.rnp@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-243B53?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+<a href="https://github.com/alviennn?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/Explore_Repositories-172B49?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 
-I translate business requirements into structured system specifications, intuitive interfaces, and maintainable digital products. My approach combines analytical thinking, user-centered design, technical implementation, and software quality assurance.
+[Expertise](#what-i-do) · [Experience](#experience) · [Projects](#selected-projects) · [Tech stack](#tech-stack--tools)
 
----
+</div>
 
-## About Me
+## About me
 
-- Interested in System Analysis, Business Analysis, and Digital Product Development.
-- Experienced in designing and developing responsive websites and application interfaces.
-- Experienced in banking technology through a Card System internship.
-- Certified in System Analysis, Software Development, and Software Quality Testing.
-- Open to professional opportunities and collaborations.
+I'm a **System Analyst, UI/UX Designer, and Frontend Developer** working across business analysis, product design, development, and quality assurance. I translate business requirements into clear system specifications, intuitive interfaces, and maintainable digital products.
 
-## Areas of Expertise
+## What I do
 
-| Discipline | Competencies |
-| --- | --- |
-| System Analysis | Requirement Analysis, UML, BPMN, ERD, Functional Specifications |
-| Business Analysis | Business Process Modeling, Gap Analysis, Business Requirements |
-| UI/UX Design | User Flows, Wireframing, Prototyping, Design Systems |
-| Frontend Development | Responsive Web Development, Component Architecture, API Integration |
-| Quality Assurance | Functional Testing, API Testing, Test Case Design, UAT, Bug Reporting |
+<div align="center">
+<img src="./assets/expertise-analysis.svg" alt="System and Business Analysis: requirements, BPMN, UML, ERD, process modeling and functional specifications" width="48%" />
+<img src="./assets/expertise-design.svg" alt="UI/UX Design: user flows, wireframes, prototypes and design systems" width="48%" />
+<img src="./assets/expertise-development.svg" alt="Frontend Development: responsive UI, reusable components, API integration and maintainable code" width="48%" />
+<img src="./assets/expertise-quality.svg" alt="Quality Assurance: functional testing, API testing, UAT, test cases, regression and bug reports" width="48%" />
+</div>
 
-## Professional Experience
+## Experience
 
-### Card System Intern — Banking Technology
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Analyzing application workflows, business processes, and functional requirements.
-- Contributing to application interface design and development.
-- Developing and maintaining reusable design system components.
-- Supporting functional testing, issue investigation, and technical documentation.
+**Banking Technology**
 
-### Digital Product & Website Development
+### Card System Intern
 
-- Designing and developing company profiles, business websites, and digital products.
-- Translating business and user requirements into functional interfaces.
-- Implementing responsive layouts and reusable components.
-- Supporting API integration, testing, and iterative improvements.
+- Analyze application workflows, business processes, and functional requirements.
+- Contribute to application interface design and development.
+- Build reusable design system components.
+- Support testing, issue investigation, and technical documentation.
 
-## Working Approach
+</td>
+<td width="50%" valign="top">
 
-`Discovery & Analysis` → `UI/UX Design` → `Development` → `Testing & Validation`
+**Digital Products**
 
----
+### Web & Product Development
+
+- Design and develop business websites and digital products.
+- Translate requirements into functional interfaces.
+- Implement responsive layouts and reusable components.
+- Integrate APIs, test features, and iterate.
+
+</td>
+</tr>
+</table>
+
+## How I work
+
+<img src="./assets/profile-workflow.svg" alt="Discover: requirements and analysis. Design: flows and prototypes. Build: components and integration. Validate: testing and refinement." width="100%" />
+
+## Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Personal Portfolio
+
+A personal portfolio website showcasing my work in digital product design and development.
+
+[**Explore repository ↗**](https://github.com/alviennn/portfolio-alvien)
+
+</td>
+<td width="50%" valign="top">
+
+### Dhurva Tech
+
+A business website for digital technology services.
+
+[**Explore repository ↗**](https://github.com/alviennn/web_dhruvatech)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Buttercup
+
+A Shopify storefront theme with a design system, responsive catalog, product pages, and cart interactions.
+
+[**Explore repository ↗**](https://github.com/alviennn/buttercup)
+
+</td>
+</tr>
+</table>
+
+[View all repositories →](https://github.com/alviennn?tab=repositories)
 
 ## Tech Stack & Tools
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<details>
+<summary><strong>View all technologies and tools</strong></summary>
 
 ### Frontend Development
 
@@ -115,30 +178,25 @@ I translate business requirements into structured system specifications, intuiti
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
----
+</details>
 
 ## Certifications
 
-- **System Analyst** — Badan Nasional Sertifikasi Profesi (BNSP)
-- **Software Development** — Certiport
-- **Software Quality Testing** — Digital Talent Scholarship
+| Certification | Issuer |
+| :--- | :--- |
+| **System Analyst** | Badan Nasional Sertifikasi Profesi (BNSP) |
+| **Software Development** | Certiport |
+| **Software Quality Testing** | Digital Talent Scholarship |
 
 ---
 
-## GitHub Repositories
+<div align="center">
 
-Explore my repositories, development projects, and technical experiments.
+### Let's connect
 
-[![View Repositories](https://img.shields.io/badge/View_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alviennn?tab=repositories)
+I'm open to professional opportunities and collaborations in system analysis, business analysis, and digital product development.
 
----
+<a href="https://www.linkedin.com/in/alvienrnp/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:alvien.rnp@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-243B53?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Send an email" /></a>
 
-## Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/alvienrnp/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvien.rnp@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alviennn)
-
----
-
-*Turning business requirements into functional, user-centered, and reliable digital products.*
+</div>
