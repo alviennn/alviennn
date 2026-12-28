@@ -10,8 +10,8 @@
     "PowerShell"
   ],
   "frameworks": [
-    "Tailwind CSS",
     "Vite",
+    "Tailwind CSS",
     "React",
     "Firebase"
   ],
